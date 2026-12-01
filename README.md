@@ -1,7 +1,9 @@
 <img width="800" height="385" alt="AIOT digital behavioral (1)" src="https://github.com/user-attachments/assets/36987e44-02c8-4d33-b1ef-0da598586147" />
 ## 示範影片 Demo Video
 * **YouTube 完整示範**：[觀看 AIoT Digital Wellbeing System 示範影片](https://youtu.be/3cMxSay3fik))
-* 
+
+[![AIoT Digital Wellbeing System 系統操作示範影片 QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://youtu.be/3cMxSay3fik)](https://youtu.be/3cMxSay3fik)
+
 # aiot-digital-wellbeing-system
 AIoT Digital Wellbeing &amp; Behavioral Intervention Prototype
 # 🛡️ AIoT 數位健康與行為干預系統 (Digital Wellbeing & Behavioral Intervention Prototype)
